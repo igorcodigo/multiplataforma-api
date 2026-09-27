@@ -1,5 +1,9 @@
 # 🌐 PlataformaEduca - Microserviço da API
 
+<!-- repos-pai:inicio -->
+> **Repositório pai:** [`Projetos_Para_Aprendizado__Back_End`](https://github.com/igorcodigo/Projetos_Para_Aprendizado__Back_End) — pasta `Projetos_Para_Aprendizado/Back_End`
+<!-- repos-pai:fim -->
+
 Este repositório contém o microserviço da API RESTful para a PlataformaEduca. Desenvolvido com Django e Django REST framework, este back-end é responsável por gerenciar a autenticação de usuários, a área de comentários e outras funcionalidades essenciais da plataforma, servindo como base para o front-end da PlataformaEduca.
 
 ## 🛠️ Tecnologias Principais
